@@ -92,7 +92,7 @@ Image-editor/
 1. **Clone the repository** inside your web server root directory (e.g. `htdocs` for XAMPP):
    ```bash
    cd C:/xampp/htdocs
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git Image-editor
+   git clone https://github.com/Daksh-g-hub/DIP-STUDIO.git Image-editor
    cd Image-editor
    ```
 
