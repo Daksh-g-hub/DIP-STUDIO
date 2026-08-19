@@ -1,0 +1,864 @@
+/* ===============================
+   GLOBAL
+================================ */
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter","Segoe UI",sans-serif;
+}
+
+
+body {
+
+    min-height:100vh;
+
+    background:
+    radial-gradient(
+        circle at 20% 20%,
+        rgba(59,130,246,0.35),
+        transparent 35%
+    ),
+    radial-gradient(
+        circle at 80% 10%,
+        rgba(168,85,247,0.25),
+        transparent 30%
+    ),
+    #020617;
+
+
+    color:#f8fafc;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding:60px 20px;
+
+}
+
+
+
+/* ===============================
+   TITLE
+================================ */
+
+
+h1 {
+
+    font-size:52px;
+
+    font-weight:800;
+
+    letter-spacing:-2px;
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+
+    background:
+    linear-gradient(
+        90deg,
+        #60a5fa,
+        #c084fc
+    );
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+}
+
+
+
+h1::after {
+
+    content:"";
+
+    display:block;
+
+    width:120px;
+
+    height:4px;
+
+    margin:18px auto;
+
+    border-radius:20px;
+
+    background:#60a5fa;
+
+}
+
+
+
+/* ===============================
+   FORM GLASS CARD
+================================ */
+
+
+form {
+
+    width:100%;
+
+    max-width:600px;
+
+
+    margin-top:35px;
+
+
+    padding:40px;
+
+
+    background:
+
+    rgba(15,23,42,0.65);
+
+
+    backdrop-filter:blur(18px);
+
+
+    border-radius:28px;
+
+
+    border:1px solid rgba(255,255,255,0.12);
+
+
+    box-shadow:
+
+    0 25px 80px rgba(0,0,0,0.45);
+
+
+}
+
+
+
+/* ===============================
+   FILE INPUT
+================================ */
+
+/* ===============================
+   Upload Box Fix
+================================ */
+
+.upload-box {
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    width:100%;
+
+    border:2px dashed #475569;
+
+    border-radius:25px;
+
+    padding:40px 20px;
+
+    background:
+    rgba(2,6,23,0.5);
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    margin-bottom:25px;
+
+}
+
+
+.upload-box:hover {
+
+    border-color:#60a5fa;
+
+    background:
+    rgba(59,130,246,0.08);
+
+}
+
+
+.upload-box input[type="file"] {
+
+    display:none;
+
+}
+
+
+.upload-box p {
+
+    margin-top:18px;
+
+    color:#64748b;
+
+    font-size:13px;
+
+}
+
+
+.upload-icon {
+
+    font-size:50px;
+
+    margin-bottom:15px;
+
+}
+
+
+.upload-text {
+
+    color:#f8fafc;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    text-align:center;
+
+}
+
+
+.upload-text span {
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+}
+
+/* ===============================
+   SELECT
+================================ */
+
+
+select {
+
+
+    width:100%;
+
+
+    padding:16px;
+
+
+    border-radius:16px;
+
+
+    background:#020617;
+
+
+    color:white;
+
+
+    border:1px solid #334155;
+
+
+    font-size:16px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+select:hover {
+
+    border-color:#60a5fa;
+
+}
+
+
+
+/* ===============================
+   PARAMETERS
+================================ */
+
+
+.param-box {
+
+
+    margin-top:20px;
+
+
+    padding:22px;
+
+
+    border-radius:20px;
+
+
+    background:
+
+    rgba(2,6,23,0.7);
+
+
+    border:
+
+    1px solid rgba(255,255,255,0.08);
+
+
+    animation:
+
+    fade .3s ease;
+
+
+}
+
+
+@keyframes fade {
+
+from {
+
+opacity:0;
+
+transform:translateY(10px);
+
+}
+
+
+to {
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+label {
+
+    font-size:15px;
+
+    color:#cbd5e1;
+
+}
+
+
+
+/* ===============================
+   INPUTS
+================================ */
+
+
+input[type="number"] {
+
+
+    width:100%;
+
+    margin-top:10px;
+
+
+    padding:14px;
+
+
+    border-radius:14px;
+
+
+    background:#0f172a;
+
+
+    border:1px solid #334155;
+
+
+    color:white;
+
+
+}
+
+
+
+
+input[type="range"] {
+
+
+    width:100%;
+
+    margin-top:18px;
+
+
+}
+
+
+
+/* ===============================
+   VALUES
+================================ */
+
+
+span {
+
+    color:#60a5fa;
+
+    font-weight:700;
+
+}
+
+
+
+/* ===============================
+   BUTTON
+================================ */
+
+
+button {
+
+
+    width:100%;
+
+
+    margin-top:35px;
+
+
+    padding:18px;
+
+
+    border:none;
+
+
+    border-radius:18px;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #2563eb,
+        #7c3aed
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+button:hover {
+
+
+    transform:translateY(-5px);
+
+
+    box-shadow:
+
+    0 15px 35px rgba(96,165,250,.35);
+
+
+}
+/* ===============================
+   Upload Box
+================================ */
+
+
+.upload-box {
+
+
+    border:2px dashed #475569;
+
+
+    border-radius:25px;
+
+
+    padding:35px 20px;
+
+
+    text-align:center;
+
+
+    background:
+
+    rgba(2,6,23,0.5);
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+    margin-bottom:25px;
+
+}
+
+
+
+.upload-box:hover {
+
+
+    border-color:#60a5fa;
+
+
+    background:
+
+    rgba(37,99,235,.08);
+
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.upload-icon {
+
+
+    font-size:45px;
+
+
+    margin-bottom:15px;
+
+}
+
+
+
+.upload-box label {
+
+
+    display:block;
+
+
+    color:#f8fafc;
+
+
+    font-size:18px;
+
+
+    font-weight:600;
+
+
+    cursor:pointer;
+
+}
+
+
+
+.upload-box label span {
+
+
+    display:block;
+
+
+    margin-top:8px;
+
+
+    font-size:14px;
+
+
+    color:#94a3b8;
+
+
+}
+
+
+
+.upload-box input[type="file"] {
+
+
+    display:none;
+
+}
+
+
+
+.upload-box p {
+
+
+    margin-top:18px;
+
+
+    font-size:13px;
+
+
+    color:#64748b;
+
+}
+
+.upload-text span {
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+}
+
+
+#file-name {
+
+    margin-top:18px;
+
+    color:#64748b;
+
+    font-size:13px;
+
+}
+
+/* ===============================
+   Brand Header
+================================ */
+
+
+h1 {
+
+    font-size:58px;
+
+    font-weight:900;
+
+    letter-spacing:-2px;
+
+    margin-bottom:10px;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #60a5fa,
+        #a855f7,
+        #ec4899
+    );
+
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+}
+
+
+
+h1 span {
+
+    color:#60a5fa;
+
+}
+
+
+
+.subtitle {
+
+    color:#94a3b8;
+
+    font-size:18px;
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    letter-spacing:.5px;
+
+}
+
+/* ===============================
+   COLOR MODELS CARD
+================================ */
+
+.module-card{
+
+    width:100%;
+    max-width:600px;
+
+    margin-top:40px;
+
+    padding:35px;
+
+    text-align:center;
+
+    background:rgba(15,23,42,.65);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:28px;
+
+    box-shadow:0 25px 80px rgba(0,0,0,.45);
+
+    transition:.3s;
+}
+
+.module-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 30px 90px rgba(96,165,250,.15);
+
+}
+
+.module-icon{
+
+    font-size:55px;
+
+    margin-bottom:18px;
+
+}
+
+.module-card h2{
+
+    font-size:30px;
+
+    color:#f8fafc;
+
+    margin-bottom:15px;
+
+}
+
+.module-card p{
+
+    color:#94a3b8;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+    margin-bottom:28px;
+
+}
+
+.module-btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        90deg,
+        #2563eb,
+        #7c3aed
+    );
+
+    color:white;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.module-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(96,165,250,.35);
+
+}
+
+/* ===============================
+   BACK BUTTON
+================================ */
+
+.back-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-top:30px;
+
+    padding:14px 28px;
+
+    border-radius:16px;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#e2e8f0;
+
+    background:rgba(15,23,42,.65);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    transform:translateY(-3px);
+
+    color:white;
+
+    border-color:#60a5fa;
+
+    box-shadow:0 12px 30px rgba(96,165,250,.25);
+
+}
+
+/* ======================================
+   COLOR MODEL CHANNEL CARDS
+====================================== */
+
+.channel-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:24px;
+
+}
+
+.channel-cards .card{
+
+    max-width:none;
+
+}
+
+.channel-cards .card__media{
+
+    height:220px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+
+}
+
+.channel-cards .card__media img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+}
